@@ -1,0 +1,17 @@
+{
+  "name": "automad",
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "test": "npx vite"
+  },
+  "author": "venkat",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite": "^6.4.2"
+  }
+}
